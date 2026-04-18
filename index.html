@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | Nurul Fadil Hidayat</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <nav class="navbar">
+        <div class="logo"><h2>NURUL FADIL HIDAYAT</h2></div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#portfolio">portfolio</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero"> <div class="slideshow">
+        <div class="slide slide-1 active"></div>
+        <div class="slide slide-2"></div>
+        <div class="slide slide-3"></div>
+    </div>
+
+    <div class="container" style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+        <div class="hero-content">
+            <h1>Hallo Guys!</h1>
+            <h2>I'm Nurul Fadil Hidayat</h2>
+            <div class="badge">Student at SMK | TKJ Student</div>
+            <p>Saya adalah siswa SMK jurusan Teknik Komputer dan Jaringan (TKJ) yang sedang belajar membuat website, desain, dan teknologi komputer.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn">HUBUNGI SAYA</a>
+                <a href="#portfolio" class="btn btn-outline">LIHAT PROJECT</a>
+            </div>
+        </div>
+        
+        <div class="hero-image">
+            <img src="images/profile3.png" alt="Foto Profil Utama" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+    </div>
+  </section>
+
+    <section id="services" class="services container">
+        <h2 class="section-title">What I Learn</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon-placeholder"><i class="fas fa-laptop-code fa-3x" style="color:#666; margin-top: 80px;"></i></div>
+                <h3>Web Development</h3>
+                <p>Saya belajar membuat website sederhana dan responsive menggunakan HTML, CSS, dan JavaScript.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-placeholder"><i class="fas fa-server fa-3x" style="color:#666; margin-top: 80px;"></i></div>
+                <h3>Computer Networking</h3>
+                <p>Saya mempelajari jaringan komputer seperti instalasi, konfigurasi, dan troubleshooting dasar.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-placeholder"><i class="fas fa-paint-brush fa-3x" style="color:#666; margin-top: 80px;"></i></div>
+                <h3>Design & Projects</h3>
+                <p>Saya juga membuat desain dan project sekolah untuk mengembangkan skill saya.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about container">
+      <div class="about-image">
+      <img src="images/profile.png" alt="Foto Profil Saya" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+        <div class="about-content">
+            <h1>About Me</h1><br>
+            <p>Saya adalah Nurul Fadil Hidayat, siswa SMK jurusan Teknik Komputer dan Jaringan (TKJ). Saya memiliki minat dalam bidang teknologi seperti pembuatan website, jaringan komputer, dan desain. Saya terus belajar melalui project sekolah dan latihan mandiri.</p>
+            <ul class="about-list">
+                <li><i class="far fa-check-square"></i> Siswa SMK jurusan TKJ</li>
+                <li><i class="far fa-check-square"></i> Belajar HTML, CSS, dan JavaScript</li>
+                <li><i class="far fa-check-square"></i> Memahami dasar jaringan komputer</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio container">
+        <h2 class="section-title">Portfolio</h2>
+        
+        <div class="portfolio-filters">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="web">Websites</button>
+            <button class="filter-btn" data-filter="design">Designs</button>
+        </div>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-item" data-category="web">
+                <a href="file:///C:/Users/DELL/Downloads/kerupuk%20gurilem/index.html" target="_blank" class="portfolio-link">
+                    <img src="images/webkerupuk.png" alt="Web 1" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Website Toko Online</h3>
+                        <p>Project latihan membuat website sederhana</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="portfolio-item" data-category="web">
+                <a href="file:///C:/Users/DELL/OneDrive/Desktop/SIMK/index.html" target="_blank" class="portfolio-link">
+                    <img src="images/websimk.png" alt="Web 2" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Company Profile</h3>
+                        <p>Website profil menggunakan HTML & CSS</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="portfolio-item" data-category="design">
+                <a href="https://ibb.co.com/JRzFQF62" target="_blank" class="portfolio-link">
+                    <img src="images/prototype.png" alt="Design 1" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Desain Poster</h3>
+                        <p>Design menggunakan Canva / Figma</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="portfolio-item" data-category="design">
+                <a href="file:///D:/game/New%20folder/game%202.html" target="_blank" class="portfolio-link">
+                    <img src="images/webgame.png" alt="Design 2" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>UI Design</h3>
+                        <p>Prototype tampilan aplikasi</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="#" class="btn">LIHAT SEMUA PROJECT</a>
+        </div>
+    </section>
+
+    <section id="skills" class="skills container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-carousel-wrapper">
+            <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+            
+            <div class="skills-container">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-desktop"></i></div>
+                    <h4>WEB DEVELOPMENT</h4>
+                    <p>HTML | CSS | JavaScript</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-cogs"></i></div>
+                    <h4>NETWORKING</h4>
+                    <p>LAN | IP Address | Router | Mikrotik</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h4>DESIGN</h4>
+                    <p>Figma | Canva | UI Design</p>
+                </div>
+                <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-folder-open"></i></div>
+                <h4>PROJECT</h4>
+                <p>Project Sekolah | Latihan Mandiri</p>
+                </div>
+            </div>
+
+            <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+<section id="contact" class="contact-section">
+        <h2 class="section-title">Get In Touch</h2>
+        
+        <div class="contact-container">
+            
+            <div class="contact-info">
+                <div style="margin-bottom: 2.5rem;">
+                    <h2 style="font-size: 2.2rem; color: var(--light-blue); margin-bottom: 0.5rem;">Let's Collaborate</h2>
+                    <p style="color: var(--text-secondary);">Silakan hubungi saya untuk diskusi project atau kolaborasi belajar.</p>
+                </div>
+                
+                <div class="contact-details" style="margin-bottom: 2.5rem;">
+                    <div class="contact-item">
+                    <a href="mailto:nurulfadilhidayat@gmail.com" class="contact-item contact-link" style="text-decoration: none; color: inherit; display: flex;">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>nurulfadilhidayat@gmail.com</p>
+                        </div>
+                    </div>
+                    </a> 
+
+                    <a href="https://maps.app.goo.gl/GMyFSmEUGHQTZvQq5" target="_blank" class="contact-item contact-link" style="text-decoration: none; color: inherit; display: flex;">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Bandung, Indonesia</p>
+                        </div>
+                    </a>
+
+                    <a href="https://wa.me/6289646370181" target="_blank" class="contact-item contact-link" style="text-decoration: none; color: inherit; display: flex;">
+                        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <p>+62 896-4637-0181</p>
+                        </div>
+                    </a>
+                </div>
+
+                <h3 style="margin-bottom: 1rem; font-size: 1.1rem;">Follow My Work</h3>
+                <div class="social-links">
+                    <a href="https://www.tiktok.com/nurulfadilhidayat04" target="_blank" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://instagram.com/nurul_fadil_hidayat" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="https://fb.me/نورل فضيل" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div> 
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" class="form-control" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+            </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container">
+            <h2>SAYA SIAP BELAJAR DAN MENGEMBANGKAN SKILL DI BIDANG TEKNOLOGI</h2>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-white">HUBUNGI SAYA</a>
+                <a href="#portfolio" class="btn btn-white">LIHAT PROJECT</a>
+            </div>
+        </div>
+    </section>
+
+<script src="script/script.js"></script>
+</body>
+</html>
